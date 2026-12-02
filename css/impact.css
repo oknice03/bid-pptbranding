@@ -300,3 +300,21 @@ body{overflow-x:clip;color:var(--ink);font-family:var(--font)}
 /* 목차 카드: 번호 삭제, 제목 크게 + 파란색 */
 #toc .toc-card h3{font-size:clamp(24px,2.4vw,30px);font-weight:800;color:var(--blue);letter-spacing:-.04em;margin-bottom:14px}
 #toc .toc-card:hover h3{color:var(--blue-dark)}
+
+/* ===== 브랜드 철학 (2026-12, 세 사이트 공통) ===== */
+.philo-section{position:relative;overflow:hidden;padding:130px 24px;background:radial-gradient(800px 420px at 85% 0%,rgba(10,132,255,.35),transparent 60%),linear-gradient(160deg,#071528 0%,#0b2445 55%,#0d2f5c 100%);color:#fff;text-align:center}
+.philo-section .philo-inner{max-width:1120px;margin:0 auto}
+.philo-section .philo-label{font-size:13px;font-weight:700;letter-spacing:.18em;color:#9fd0ff;margin:0 0 22px}
+.philo-section .philo-title{margin:0;font-size:clamp(32px,5vw,64px);font-weight:800;line-height:1.25;letter-spacing:-.05em;color:#fff}
+.philo-section .philo-title em{font-style:normal;color:#ffe23b}
+.philo-section .philo-kicker{display:block;margin-bottom:18px;font-size:14px;font-weight:700;letter-spacing:.04em;color:rgba(255,255,255,.7)}
+.philo-section .philo-lead{margin:26px auto 0;max-width:720px;font-size:clamp(16px,1.8vw,20px);line-height:1.8;color:rgba(255,255,255,.8)}
+.philo-section .philo-pillars{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.philo-section .philo-pillars li{display:flex;flex-direction:column;align-items:center;gap:10px;padding:36px 26px;border-radius:22px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(4px)}
+.philo-section .philo-en{font-size:12px;font-weight:800;letter-spacing:.2em;color:#9fd0ff}
+.philo-section .philo-pillars strong{font-size:clamp(22px,2.4vw,28px);font-weight:800;letter-spacing:-.04em;color:#fff}
+.philo-section .philo-desc{font-size:15px;line-height:1.7;color:rgba(255,255,255,.75)}
+.philo-section .philo-close{margin:52px 0 0;font-size:clamp(19px,2.2vw,26px);font-weight:500;color:rgba(255,255,255,.88);letter-spacing:-.03em}
+.philo-section .philo-close strong{color:#ffe23b;font-weight:800}
+@media(max-width:860px){.philo-section .philo-pillars{grid-template-columns:1fr}}
+@media(max-width:720px){.philo-section{padding:80px 22px}.philo-section .philo-lead br{display:none}}
