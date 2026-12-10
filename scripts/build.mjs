@@ -1,3 +1,4 @@
+import {readableHtml} from './readability.mjs';
 import { readFile, writeFile, readdir, mkdir, copyFile, access, rm, lstat } from 'node:fs/promises';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -134,6 +135,8 @@ pages.unshift({url:'/',html:home.replace('</head>',noScript+'</head>'),date:upda
 
 const llmsText=buildLlmsText(site,cases,guides);
 for(const p of pages) if(!p.exclude) p.html=p.html.replace('</head>','<link rel="describedby" href="/llms.txt" type="text/plain"></head>');
+
+for(const p of pages) p.html=readableHtml(p.html);
 
 // Copy only assets referenced by the final rendered pages, not superseded home galleries.
 for(const p of pages) for(const match of p.html.matchAll(/(?:src|href)="(\/?assets\/img\/[^"]+)"/g)) images.add('/'+match[1].replace(/^\//,''));
