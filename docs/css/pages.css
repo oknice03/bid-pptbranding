@@ -134,3 +134,7 @@
 .mp-source-box p,.mp-prose .mp-note{font-size:14px;line-height:1.8}
 .mp-source-box a{overflow-wrap:anywhere}
 @media(max-width:600px){.mp-case-facts{grid-template-columns:1fr;gap:16px;padding:20px 0}.mp-case-facts>div{display:grid;grid-template-columns:85px minmax(0,1fr);gap:12px}.mp-case-facts dt{margin:2px 0 0}.mp-case-facts dd{font-size:15px}.mp-prose .mp-story-section h2{font-size:24px}.mp-source-box{padding:22px}.mp-case-jump{font-size:13px;margin-bottom:32px}}
+
+/* Shared editorial rule: sentences start on a new line, with natural mobile wrapping. */
+p,li,figcaption,dd{word-break:keep-all;overflow-wrap:anywhere}
+.pb-sentence-break{display:initial}
